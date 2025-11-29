@@ -39,7 +39,7 @@ const FollowerCard = () => {
 
             
             <div className="p-6 mt-14 text-center ">
-              <h2 className="text-2xl font-bold text-black">Hussain Ali</h2>
+              <h2 className="text-2xl font-bold ">Hussain Ali</h2>
               <p className="text-gray-600">Frontend Developer</p>
               <p className="text-gray-500">Hussaindev2007@gmail.com</p>
 
@@ -75,3 +75,4 @@ const FollowerCard = () => {
 };
 
 export default FollowerCard;
+
